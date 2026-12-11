@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Rewind 2020 — unofficial Roblox nostalgia fan project</title>
+<meta name="description" content="An unofficial fan-made recreation of the 2020-era Roblox game discovery experience. Not affiliated with Roblox Corporation.">
+<meta name="theme-color" content="#00a2ff">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Rewind 2020">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="preload" href="fonts/montserrat-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/montserrat-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
+<script src="boot.js"></script>
+</head>
+<body>
+<header class="rbx-header" id="header">
+  <button class="icon-btn menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false"></button>
+  <a class="brand" href="#/home" aria-label="Rewind 2020 home">
+    <img class="brand-mark" src="icons/mark.svg" alt="" width="24" height="24">
+    <span class="brand-word">REWIND<small id="brandYear">2020</small></span>
+  </a>
+  <nav class="nav-links" aria-label="Main">
+    <a href="#/games" data-nav="games">Games</a>
+    <a href="#/discover" data-nav="discover">Discover</a>
+    <a href="#/nostalgia" data-nav="nostalgia">Nostalgia</a>
+    <a href="#/rooms" data-nav="rooms">Game Night</a>
+  </nav>
+  <form class="search" id="searchForm" role="search" autocomplete="off">
+    <label class="sr-only" for="searchInput">Search games</label>
+    <input id="searchInput" type="search" placeholder="Search" enterkeyhint="search" aria-autocomplete="list" aria-controls="searchDrop">
+    <button class="search-go" type="submit" aria-label="Search" id="searchGo"></button>
+    <ul class="search-dropdown" id="searchDrop" role="listbox"></ul>
+  </form>
+  <div class="header-right">
+    <label class="year-select" title="Time machine: only show games that existed by this year">
+      <span class="ic-holder" id="clockIc"></span><span class="label">Year</span>
+      <select id="yearSelect" aria-label="Time machine year"></select>
+    </label>
+    <button class="icon-btn" id="themeBtn" aria-label="Toggle dark theme"></button>
+  </div>
+</header>
+<nav class="left-nav" id="leftNav" aria-label="Sections"></nav>
+<div class="scrim" id="scrim"></div>
+<main class="content" id="main" tabindex="-1"></main>
+<script src="app.js"></script>
+</body>
+</html>

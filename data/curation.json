@@ -1,0 +1,31 @@
+{
+  "_about": "Hand-curated SEARCH TERMS only. No IDs, dates or stats live here: the crawler looks each title up through Roblox's public search, keeps only real games created before 2023, and takes every fact (ID, creator, creation date, players, visits, thumbnail) from Roblox's own APIs. 'Popular around 2020' is an editor's list from community memory, not official historical statistics. Edit freely.",
+  "collections": {
+    "hits2020": {
+      "title": "Popular around 2020",
+      "note": "Editor's picks of games that were widely played in 2020. Not official Roblox statistics.",
+      "titles": ["Adopt Me!", "Piggy", "Jailbreak", "MeepCity", "Arsenal", "Tower of Hell", "Murder Mystery 2", "Welcome to Bloxburg", "Royale High", "Brookhaven", "Mad City", "Phantom Forces", "Bee Swarm Simulator", "Natural Disaster Survival", "Work at a Pizza Place", "Theme Park Tycoon 2", "Islands", "Flee the Facility", "Epic Minigames", "Tower Defense Simulator", "Blox Fruits", "Dungeon Quest", "Mining Simulator", "Break In", "Bubble Gum Simulator", "Super Golf", "Survive the Killer", "Hide and Seek Extreme", "Speed Run 4", "Dragon Adventures", "Ninja Legends", "Vehicle Simulator", "Lumber Tycoon 2", "Counter Blox", "BIG Paintball", "Zombie Attack", "Robloxian High School", "Prison Life", "Super Bomb Survival", "Ro-Ghoul", "A Bizarre Day", "Strucid", "Bad Business", "Notoriety", "Flood Escape 2", "Booga Booga", "Camping", "Retail Tycoon", "Miner's Haven", "Treasure Hunt Simulator"]
+    },
+    "story": {
+      "title": "Classic Story Games",
+      "titles": ["Camping", "Break In", "Field Trip Z", "Airplane", "Daycare", "Sleepover", "The Normal Elevator", "Camping 2", "Airplane 2", "Daycare 2", "Field Trip", "Break In Story", "Escape Grandma's House", "Babysitting", "Robbery"]
+    },
+    "tycoon": {
+      "title": "Classic Tycoons",
+      "titles": ["Lumber Tycoon 2", "Theme Park Tycoon 2", "Retail Tycoon", "Miner's Haven", "Super Hero Tycoon", "Pizza Factory Tycoon", "Restaurant Tycoon", "Car Dealership Tycoon", "Factory Simulator", "2 Player Superhero Tycoon", "Ninja Tycoon", "Fast Food Tycoon", "Oil Warfare Tycoon", "Pirate Tycoon", "Space Tycoon"]
+    },
+    "obby": {
+      "title": "Classic Obbies",
+      "titles": ["Tower of Hell", "Speed Run 4", "Mega Fun Obby", "Escape the Bathroom Obby", "Escape the Prison Obby", "Escape School Obby", "Mega Easy Obby", "The Really Easy Obby", "Juke's Towers of Hell", "Escape the Pizzeria Obby", "Escape the Dentist Obby", "Escape the Hospital Obby", "Rainbow Obby", "Parkour", "The Impossible Obby"]
+    },
+    "survival": {
+      "title": "Classic Survival Games",
+      "titles": ["Natural Disaster Survival", "Super Bomb Survival", "Survive the Disasters", "Zombie Attack", "Apocalypse Rising", "Flood Escape 2", "Survive and Kill the Killers in Area 51", "Booga Booga", "Hide and Seek Extreme", "Survive the Killer", "Flee the Facility", "Piggy", "Murder Mystery 2", "Survive the Night", "Those Who Remain", "Lord of the Flies", "Island Royale", "Survival 303"]
+    },
+    "roleplay": {
+      "title": "Classic Roleplay Games",
+      "titles": ["MeepCity", "Welcome to Bloxburg", "Royale High", "Adopt Me!", "Brookhaven", "Robloxian High School", "Work at a Pizza Place", "Vehicle Simulator", "RoCitizens", "Neighborhood of Robloxia", "Greenville", "Southwest Florida", "Life in Paradise", "Hotel Elephant", "Pizza Place", "Roville", "Ultimate Driving", "Bloxton Hotels"]
+    }
+  },
+  "keywords": ["obby", "tycoon", "story", "survival", "roleplay", "simulator", "horror", "racing", "fps", "sword fight", "fighting", "rpg", "adventure", "town and city", "escape", "minigames", "murder", "disaster", "hide and seek", "parkour", "building", "sandbox", "zombie", "military", "pirate", "ninja", "anime", "school", "pizza", "theme park", "classic", "sci-fi", "medieval", "wild west", "space", "boat", "plane", "car", "train", "fishing", "pets", "tower defense", "battle royale", "paintball", "laser tag", "kart", "skate", "snow", "ocean", "dragon", "castle", "hotel", "restaurant", "prison", "police", "superhero", "magic", "dance", "music", "camping", "elevator", "island", "lava", "rocket", "mining", "lumber", "farming", "fashion", "high school", "trivia", "maze", "puzzle", "shooter", "war", "sword", "knife", "bloxy", "hangout", "cafe"]
+}

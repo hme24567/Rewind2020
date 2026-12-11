@@ -1,0 +1,12 @@
+# One-click deploy on Render (free plan). See README → "Host it for free".
+services:
+  - type: web
+    name: rewind-2020
+    runtime: node
+    plan: free
+    buildCommand: "true"
+    startCommand: node server/server.js
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_VERSION
+        value: "22"

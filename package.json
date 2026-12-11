@@ -1,0 +1,13 @@
+{
+  "name": "rewind-2020",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Unofficial fan project: a 2020-style Roblox game discovery site for playing classic games with friends. Not affiliated with Roblox Corporation.",
+  "license": "MIT",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "start": "node server/server.js",
+    "crawl": "node server/crawl.js",
+    "test": "node test/run-tests.js"
+  }
+}
